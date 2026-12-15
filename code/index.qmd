@@ -17,7 +17,7 @@ format:
     code-overflow: wrap
 ---
 
-# Importing the most amazing dataset
+# Importing the most amazing datase
 
 Welcome! In this demo, we will explore **GitHub, reproducible workflows, and data visualisation** using a small dataset of birds.
 
